@@ -73,12 +73,16 @@
     </tr>
     <tr>
       <td valign="top">
-        <code>╰─ ◌ desktop_i18n:</code><br><br>
+        <code>╰─ ◌ apps_frontend:</code><br><br>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"><br>
         <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=ffffff" alt="PyQt6">
         <img src="https://img.shields.io/badge/JavaFX-8B5CF6?style=flat-square" alt="JavaFX">
         <img src="https://img.shields.io/badge/i18n-38E8FF?style=flat-square" alt="Internationalization">
         <img src="https://img.shields.io/badge/FFmpeg-5B78FF?style=flat-square&logo=ffmpeg&logoColor=ffffff" alt="FFmpeg"><br>
-        <sub><code>desktop apps · packaging · internationalization · media tooling</code></sub>
+        <sub><code>mobile · web · desktop apps · packaging · internationalization · media tooling</code></sub>
       </td>
       <td valign="top">
         <code>╰─ ◉ environment:</code><br><br>
@@ -120,7 +124,7 @@
 
 **Subtitle Processor**
 
-Python 3.13 + PyQt6 subtitle suite with GUI/CLI, subtitle QA and analytics, SQLite history, translation providers and FFmpeg packaging. FastAPI and local Whisper transcription are optional extras.
+Python 3.14 + PyQt6 subtitle suite with GUI/CLI, subtitle QA and analytics, SQLite history, translation providers and FFmpeg packaging. FastAPI and local Whisper transcription are optional extras.
 
 <p>
 <a href="https://github.com/marodriguezd/SRT4U-Subtitle-Processor">
@@ -184,7 +188,7 @@ Flutter + Dart app for recording wash days, browsing a calendar, reviewing weekl
 
 **Local-First Learning Workspace**
 
-React 19 + TypeScript learning environment with browser-based SQLite WASM, notes, books, knowledge graph, SM-2 spaced repetition and on-device AI. Optional FastAPI backend.
+React 19 + TypeScript learning environment with browser-based SQLite WASM, notes, books, knowledge graph, SM-2 spaced repetition and on-device AI. Also runs as a self-hosted Tauri desktop hub with an Android client and signed auto-updates; optional FastAPI backend.
 
 <p>
 <a href="https://github.com/marodriguezd/CrossedArts">
@@ -195,13 +199,17 @@ React 19 + TypeScript learning environment with browser-based SQLite WASM, notes
 </td>
 <td width="50%" valign="top" align="left">
 
-### `06 / PORTFOLIO LAB`
+### `06 / ZEN`
 
-**Projects in Active Development**
+**Wim Hof Method — Breathwork & Cold Exposure**
 
-A growing space for experiments, prototypes and new portfolio work. More details will be added as projects reach a presentable milestone.
+React 19 + TypeScript vitality hub: guided breathing and retention, cold and contrast therapy, an apnea push-up test and an offline progress dashboard with achievements. 100% offline, zero telemetry; Android via Capacitor, desktop via Tauri.
 
-<sub><code>status: expanding · documentation in progress</code></sub>
+<p>
+<a href="https://github.com/marodriguezd/Zen">
+<img src="https://img.shields.io/badge/OPEN_REPO-3CE882?style=flat-square&logo=github&logoColor=ffffff&labelColor=0A0D18" alt="Open Zen repository">
+</a>
+</p>
 
 </td>
 </tr>
