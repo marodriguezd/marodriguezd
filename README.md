@@ -55,8 +55,8 @@
       </td>
       <td width="50%" valign="top">
         <code>├─ ◫ software_backend:</code><br><br>
-        <img src="https://skillicons.dev/icons?i=java,spring,fastapi,sqlite,docker" alt="Java, Spring, FastAPI, SQLite and Docker"><br>
-        <sub><code>Java · Spring Boot · FastAPI · SQLite · Docker</code></sub>
+        <img src="https://skillicons.dev/icons?i=java,spring,fastapi,sqlite,docker,rust" alt="Java, Spring, FastAPI, SQLite, Docker and Rust"><br>
+        <sub><code>Java · Spring Boot · FastAPI · SQLite · Docker · Rust</code></sub>
       </td>
     </tr>
     <tr>
@@ -76,26 +76,28 @@
         <code>╰─ ◌ apps_frontend:</code><br><br>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=ffffff" alt="Kotlin">
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"><br>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=11162A" alt="Tauri"><br>
         <img src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=ffffff" alt="PyQt6">
         <img src="https://img.shields.io/badge/JavaFX-8B5CF6?style=flat-square" alt="JavaFX">
         <img src="https://img.shields.io/badge/i18n-38E8FF?style=flat-square" alt="Internationalization">
         <img src="https://img.shields.io/badge/FFmpeg-5B78FF?style=flat-square&logo=ffmpeg&logoColor=ffffff" alt="FFmpeg"><br>
-        <sub><code>mobile · web · desktop apps · packaging · internationalization · media tooling</code></sub>
+        <sub><code>kotlin · tauri · mobile · web · desktop apps · packaging · internationalization · media tooling</code></sub>
       </td>
       <td valign="top">
         <code>╰─ ◉ environment:</code><br><br>
-        <img src="https://img.shields.io/badge/Fedora_Linux-51A2DA?style=flat-square&logo=fedora&logoColor=ffffff" alt="Fedora Linux">
+        <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=ffffff" alt="Arch Linux">
         <img src="https://img.shields.io/badge/Linux--first-FFE1A6?style=flat-square&logo=linux&logoColor=11162A" alt="Linux-first workflow">
         <img src="https://img.shields.io/badge/terminal--native-FF79C6?style=flat-square" alt="Terminal-native workflow"><br>
-        <sub><code>daily environment · Linux-native workflow</code></sub>
+        <sub><code>daily environment · Arch-based · Fedora & Ubuntu in rotation</code></sub>
       </td>
     </tr>
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2"><code>status: building · environment: Fedora Linux · mode: data + software + AI</code></td>
+      <td colspan="2"><code>status: building · environment: Arch Linux · mode: data + software + AI</code></td>
     </tr>
   </tfoot>
 </table>
@@ -156,7 +158,7 @@ Java 21 + JavaFX cross-platform task manager with SQLite persistence, Pomodoro t
 
 **On-Device Speech & Live Subtitles**
 
-Android speech-to-text with Java + Rust + GGML, Nemotron streaming ASR, IME keyboard, floating subtitles and audio routing; inference runs on-device.
+Android speech-to-text with Kotlin + Rust: on-device ASR (Canary, Cohere and Nemotron streaming), LiteRT-LM post-processing, IME keyboard, floating subtitles and audio routing; all inference runs on-device.
 
 <p>
 <a href="https://github.com/marodriguezd/Aura-Transcribe">
@@ -257,7 +259,7 @@ React 19 + TypeScript vitality hub: guided breathing and retention, cold and con
 
 <br><br>
 
-<code>fedora@marodriguezd:~$ echo "thanks for stopping by"</code>
+<code>arch@marodriguezd:~$ echo "thanks for stopping by"</code>
 
 </div>
 
