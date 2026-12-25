@@ -13,7 +13,7 @@
 <rect x="14" y="14" width="1152" height="582" rx="14" fill="none" stroke="#293652"/>
 <path d="M14 62H1166" stroke="#293652"/>
 <circle cx="38" cy="38" r="6" fill="#FF5F57"/><circle cx="59" cy="38" r="6" fill="#FEBC2E"/><circle cx="80" cy="38" r="6" fill="#28C840"/>
-<text x="590" y="43" text-anchor="middle" class="m muted" font-size="13">bash — profile.yml — Fedora Linux</text>
+<text x="590" y="43" text-anchor="middle" class="m muted" font-size="13">bash — profile.yml — Arch Linux</text>
 <rect x="35" y="84" width="430" height="486" rx="8" fill="#0D1526" stroke="#2B3954"/>
 <path d="M35 122H465" stroke="#2B3954"/>
 <text x="51" y="109" class="m lav" font-size="13" font-weight="700" letter-spacing="1.4">MARODRIGUEZD.SYS</text>
@@ -24,7 +24,7 @@
 <text x="54" y="246" class="m pink" font-size="15">junior-data-analyst</text>
 <path d="M54 267H447" stroke="#293652"/>
 <text x="54" y="297" class="m cyan" font-size="14">$ cat /etc/os-release</text>
-<text x="54" y="321" class="m muted" font-size="14">NAME=Fedora Linux</text>
+<text x="54" y="321" class="m muted" font-size="14">NAME=Arch Linux</text>
 <text x="54" y="343" class="m muted" font-size="14">PLATFORM=Linux</text>
 <text x="54" y="365" class="m green" font-size="14">STATUS=READY</text>
 <text x="54" y="398" class="m cyan" font-size="14">$ focus --current</text>
@@ -53,7 +53,7 @@
 
 <rect x="510" y="270" width="300" height="135" rx="7" fill="#101A2D" stroke="#34425E"/>
 <text x="530" y="297" class="m pink" font-size="12">ENVIRONMENT</text>
-<text x="530" y="325" class="m muted" font-size="14">OS</text><text x="630" y="325" class="m cream" font-size="14">Fedora Linux</text>
+<text x="530" y="325" class="m muted" font-size="14">OS</text><text x="630" y="325" class="m cream" font-size="14">Arch Linux</text>
 <text x="530" y="349" class="m muted" font-size="14">STACK</text><text x="630" y="349" class="m cream" font-size="14">Python · SQL · AI</text>
 <text x="530" y="373" class="m muted" font-size="14">TOOLS</text><text x="630" y="373" class="m cream" font-size="14">Git · Docker · CI/CD</text>
 <text x="530" y="397" class="m green" font-size="13">● native Linux workflow</text>
