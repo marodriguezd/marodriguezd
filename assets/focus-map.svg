@@ -17,7 +17,7 @@
   <circle cx="190" cy="105" r="37" fill="#111A2D" stroke="#45E9FF"/><text x="190" y="101" text-anchor="middle" class="m cyan" font-size="14" font-weight="700">DATA</text><text x="190" y="119" text-anchor="middle" class="m muted" font-size="8.5">Python · SQL</text>
   <circle cx="770" cy="105" r="37" fill="#111A2D" stroke="#FF79C6"/><text x="770" y="101" text-anchor="middle" class="m pink" font-size="14" font-weight="700">AI</text><text x="770" y="119" text-anchor="middle" class="m muted" font-size="8.5">ML · LLMs</text>
   <circle cx="190" cy="225" r="37" fill="#111A2D" stroke="#A78BFA"/><text x="190" y="221" text-anchor="middle" class="m lav" font-size="12" font-weight="700">SOFTWARE</text><text x="190" y="239" text-anchor="middle" class="m muted" font-size="8.5">Java · APIs</text>
-  <circle cx="770" cy="225" r="37" fill="#111A2D" stroke="#FFE1A6"/><text x="770" y="221" text-anchor="middle" class="m cream" font-size="13" font-weight="700">LINUX</text><text x="770" y="239" text-anchor="middle" class="m muted" font-size="8.5">Fedora · Git</text>
+  <circle cx="770" cy="225" r="37" fill="#111A2D" stroke="#FFE1A6"/><text x="770" y="221" text-anchor="middle" class="m cream" font-size="13" font-weight="700">LINUX</text><text x="770" y="239" text-anchor="middle" class="m muted" font-size="8.5">Arch · Git</text>
 </g>
 <circle cx="480" cy="155" r="58" fill="none" stroke="#45E9FF" opacity=".45"><animate attributeName="r" values="58;75;58" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".45;0;.45" dur="3.6s" repeatCount="indefinite"/></circle>
 </svg>
